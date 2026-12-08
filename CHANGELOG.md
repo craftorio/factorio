@@ -1,3 +1,6 @@
+**2026-12-08**
+  * Experimental Factorio v2.1.27
+---
 **2026-12-02**
   * Experimental Factorio v2.1.26
 ---
